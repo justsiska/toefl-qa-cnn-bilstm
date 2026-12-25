@@ -33,8 +33,4 @@ Lihat folder `hasil/` (tabel, grafik, tabel arsitektur, contoh salah, versi libr
 
 Ringkasan (data test): baseline 41,80%, usulan 28,69%, tanpa Conv1D 31,15%, tanpa BiLSTM 40,98%, BiLSTM diganti Conv1D 23,77% (accuracy).
 
-## Penggunaan alat AI
-Claude (Anthropic) dipakai untuk menulis dan memperbaiki kode, mencari referensi, menganalisis hasil, dan menyusun draf naskah.
 
-## Lisensi
-MIT (kode). Dataset mengikuti ketentuan pemiliknya.
