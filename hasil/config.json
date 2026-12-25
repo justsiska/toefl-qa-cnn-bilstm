@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 16,
+  "patience": 6,
+  "max_story": 900,
+  "max_qo": 60,
+  "embedding_dim": 100,
+  "vocab_size": 8468,
+  "learning_rate": 0.001,
+  "dataset": "https://github.com/iamyuanchung/TOEFL-QA/archive/refs/heads/master.zip"
+}

@@ -1,0 +1,16 @@
+Bagian,Layer,Jenis,Ukuran output,Aktivasi,Parameter
+encoder,teks,InputLayer,"(None, None)",-,0
+encoder,embedding,Embedding,"(None, None, 100)",-,846800
+encoder,dropout_embedding,SpatialDropout1D,"(None, None, 100)",-,0
+encoder,global_avgpool,GlobalAveragePooling1D,"(None, 100)",-,0
+klasifikasi,cerita,InputLayer,"(None, 900)",-,0
+klasifikasi,pertanyaan_pilihan,InputLayer,"(None, 4, 60)",-,0
+klasifikasi,ulang_cerita,RepeatVector,"(None, 4, 100)",-,0
+klasifikasi,selisih,Subtract,"(None, 4, 100)",-,0
+klasifikasi,kali,Multiply,"(None, 4, 100)",-,0
+klasifikasi,selisih_kuadrat,Multiply,"(None, 4, 100)",-,0
+klasifikasi,gabung,Concatenate,"(None, 4, 400)",-,0
+klasifikasi,dropout,Dropout,"(None, 4, 400)",-,0
+klasifikasi,skor,Dense,"(None, 4, 1)",linear,401
+klasifikasi,flatten,Flatten,"(None, 4)",-,0
+klasifikasi,output,Activation,"(None, 4)",softmax,0

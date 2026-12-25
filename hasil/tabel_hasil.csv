@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,Macro-F1,Parameter,Waktu (s),Epoch terbaik,Acc train (epoch terbaik),Acc dev (epoch terbaik),Selisih F1 vs usulan,Tambahan parameter vs baseline,Waktu relatif (x baseline)
+baseline,0.418,0.4128,0.4208,0.4138,847201,16.9828,4,0.2915,0.371,0.1284,0,1.0
+usulan,0.2869,0.2869,0.2865,0.2854,1017041,37.7307,2,0.2483,0.3387,0.0,169840,2.2217
+var1_tanpa_conv,0.3115,0.3146,0.3116,0.3122,964177,24.6963,1,0.258,0.3548,0.0267,116976,1.4542
+var2_tanpa_bilstm,0.4098,0.4105,0.415,0.4104,918225,25.5688,4,0.4491,0.3548,0.1249,71024,1.5056
+var3_bilstm_jadi_conv,0.2377,0.2448,0.24,0.2405,967505,47.34,2,0.2245,0.3306,-0.0449,120304,2.7875

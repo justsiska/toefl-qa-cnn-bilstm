@@ -1,0 +1,20 @@
+Bagian,Layer,Jenis,Ukuran output,Aktivasi,Parameter
+encoder,teks,InputLayer,"(None, None)",-,0
+encoder,embedding,Embedding,"(None, None, 100)",-,846800
+encoder,dropout_embedding,SpatialDropout1D,"(None, None, 100)",-,0
+encoder,conv1d_1,Conv1D,"(None, None, 128)",relu,38528
+encoder,maxpool,MaxPooling1D,"(None, None, 128)",-,0
+encoder,conv1d_2,Conv1D,"(None, None, 128)",relu,49280
+encoder,global_maxpool,GlobalMaxPooling1D,"(None, 128)",-,0
+klasifikasi,cerita,InputLayer,"(None, 900)",-,0
+klasifikasi,pertanyaan_pilihan,InputLayer,"(None, 4, 60)",-,0
+klasifikasi,ulang_cerita,RepeatVector,"(None, 4, 128)",-,0
+klasifikasi,selisih,Subtract,"(None, 4, 128)",-,0
+klasifikasi,kali,Multiply,"(None, 4, 128)",-,0
+klasifikasi,selisih_kuadrat,Multiply,"(None, 4, 128)",-,0
+klasifikasi,gabung,Concatenate,"(None, 4, 512)",-,0
+klasifikasi,dropout,Dropout,"(None, 4, 512)",-,0
+klasifikasi,dense,Dense,"(None, 4, 64)",relu,32832
+klasifikasi,skor,Dense,"(None, 4, 1)",linear,65
+klasifikasi,flatten,Flatten,"(None, 4)",-,0
+klasifikasi,output,Activation,"(None, 4)",softmax,0
